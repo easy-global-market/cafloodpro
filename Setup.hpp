@@ -53,11 +53,11 @@ struct Setup
 
 	//bool addHeights = false;
 	bool addHeights;
-	std::vector<double> addedHeight;
+	std::vector<CA::Real> addedHeight;
 	CA::AsciiGrid<CA::State>* heightAdjustmentMap;
 
 	// array of band values, used to produce the banded output
-	double* bands;
+	CA::Real* bands;
 	unsigned int numberOfBands;
 
 	//bool finalDepthsBandedOutput = false;

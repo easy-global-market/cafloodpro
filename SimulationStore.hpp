@@ -148,7 +148,7 @@ struct SimulationStore
 		//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 		// default bands values
-		setup.bands = new double[1]();
+		setup.bands = new CA::Real[1]();
 		setup.bands[0] = 1;
 
 		
